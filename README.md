@@ -13,7 +13,7 @@
 8. Вывести max_idx и array[max_idx].
 9. Конец.
 ## 3. Блок-схема и код
-![Блок-схема работы 14]()
+![Блок-схема работы 14](https://github.com/Lerik612/domashka14/blob/master/блок%20схема.jpg)
 ```c
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
